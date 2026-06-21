@@ -296,31 +296,6 @@ export default function Navbar() {
                 </div>
             </div>
 
-            <style jsx>{`
-                .navbar-link {
-                    color: var(--text-secondary);
-                    transition: color 0.3s ease;
-                }
-                
-                .navbar-link:hover {
-                    color: var(--cafe-mousse);
-                }
-                
-                .navbar-link-active {
-                    color: var(--cafe-mousse);
-                    font-weight: 500;
-                }
-                
-                .navbar-underline {
-                    background: linear-gradient(90deg, var(--cafe-mousse), #c9a96e);
-                }
-                
-                @media (max-width: 768px) {
-                    .navbar-custom {
-                        padding: 0;
-                    }
-                }
-            `}</style>
         </>
     );
 }

@@ -1,39 +1,39 @@
 "use client";
 
 import Link from "next/link";
-import { Users, User, BookOpen, ArrowRight, Rocket, Coffee } from "lucide-react";
+import { Users, User, BookOpen, ArrowRight, Rocket, Copy } from "lucide-react";
 
 const STATS = [
   {
     icon: <User size={20} />,
     value: "8+",
     label: "Solo projects",
-    sub: "Conçus & livrés seul",
+    sub: "Designed & shipped solo",
   },
   {
     icon: <Users size={20} />,
     value: "4+",
     label: "Team projects",
-    sub: "En collaboration agile",
+    sub: "Agile team collaboration",
   },
   {
     icon: <BookOpen size={20} />,
     value: "3+",
     label: "Years learning",
-    sub: "En continu, chaque jour",
+    sub: "Continuous, every day",
   },
   {
-    icon: <Coffee size={20} />,
+    icon: <Copy size={20} />,
     value: "∞",
-    label: "Cups of coffee",
-    sub: "Aucun regret",
+    label: "Open tabs",
+    sub: "No regrets",
   },
 ];
 
 const PHRASES = [
-  "Chaque projet est une opportunité de casser quelque chose et d'apprendre pourquoi.",
-  "Je construis des outils que j'aurais voulu avoir.",
-  "Du backend à l'UI — je préfère avoir la vision d'ensemble.",
+  "Every project is a chance to break something and learn why.",
+  "I build tools I wish I had.",
+  "From backend to UI — I prefer the full picture.",
 ];
 
 export default function ProjectsBanner() {
@@ -66,11 +66,11 @@ export default function ProjectsBanner() {
       {/* CTA */}
       <div className="banner-cta-row">
         <p className="banner-cta-text">
-          Vous avez un projet en tête&nbsp;? Je suis disponible pour collaborer.
+          Got a project in mind&nbsp;? I&apos;m available to collaborate.
         </p>
         <Link href="/contact" className="banner-cta-btn">
           <Rocket size={16} />
-          Me contacter
+          Contact me
           <ArrowRight size={15} className="btn-arrow" />
         </Link>
       </div>
